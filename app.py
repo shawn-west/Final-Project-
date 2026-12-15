@@ -12,7 +12,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATA_DIR = Path(__file__).parent / "data"
+DATA_DIR = Path(__file__).parent / "Data"
 
 
 # Load data
@@ -51,7 +51,7 @@ df, geojson = load_data()
 
 
 # Header
-st.title("🚕 NYC Taxi Demand Predictor")
+st.title("NYC Taxi Demand Predictor 🚕 ")
 
 st.markdown(
     "Using machine learning to forecast hourly taxi "
