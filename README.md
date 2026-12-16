@@ -124,6 +124,14 @@ Launch the application:
 python3 -m streamlit run app.py
 ```
 
+## Video
+
+[Watch the 3-minute project presentation](YOUR_YOUTUBE_LINK)
+
+## Q&A
+
+Questions and answers are available in the [Issues tab](../../issues).
+
 ## Stakeholder Recommendation
 
 Taxi fleet operators could use hourly demand predictions to identify locations with high anticipated pickup activity and inform driver allocation decisions.
@@ -149,7 +157,7 @@ Random Forest is the preferred model because it demonstrated lower prediction er
 
 ## Author
 
-Shawn West
+Shawn Tribuce
 
 Data Science and Economics
 
